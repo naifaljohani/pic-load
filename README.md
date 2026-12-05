@@ -1,7 +1,7 @@
 # PIC Load
 
 > [!WARNING]
-> **All the designs are preliminary and have bugs. You have been warned.**
+> **All the designs are preliminary and not compliance certified. You have been warned.**
 
 <img src="docs/job1.gif" alt="PIC Load PCB 3D view" width="100%">
 
