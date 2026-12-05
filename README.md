@@ -21,7 +21,7 @@ This repo uses two licenses:
 
 | Part | License |
 |------|---------|
-| Firmware (`Firmware/`) and the PC GUI (`gui.py`) | [MIT License](LICENSE) |
+| Firmware (`Firmware/`) | [MIT License](LICENSE) |
 | Hardware design files (`Hardware/`: Altium schematics, PCB layouts, 3D models, block diagram) | [CERN Open Hardware Licence v2 – Permissive (CERN-OHL-P-2.0)](Hardware/LICENSE) |
 
 Copyright (c) 2026 naifaljohani
