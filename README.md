@@ -2,12 +2,6 @@
 
 > [!WARNING]
 > **All the designs are preliminary and have bugs. You have been warned.**
->
-> **The hardware designs and firmware are provided "AS IS", with no warranty of any kind.**
-> This is a hobby proof of concept. It hasn't been certified or safety tested, and it is not guaranteed to work or to be fit for any purpose.
-> An electronic DC load handles significant power and heat. **You build and use it entirely at your own risk.**
-> The author accepts **no liability** for any damage, injury or loss that comes from using these files or any device made from them.
-> This disclaimer is set out in section 5 of the CERN-OHL-P and in the MIT License.
 
 <img src="docs/job1.gif" alt="PIC Load PCB 3D view" width="100%">
 
