@@ -27,6 +27,3 @@ restructure firmware code and documentation. The hardware design (schematics,
 PCB layout) was not AI-assisted.
 
 All AI-assisted work was reviewed, built and tested on the real hardware.
-
-This does not change the licenses or the "as is" disclaimer above: please
-review and test the design yourself before relying on it.
