@@ -26,7 +26,7 @@ This repo uses two licenses:
 
 Copyright (c) 2026 naifaljohani
 
-## Use of AI tools
+## Use of AI
 
 AI assistants were used during development, mainly to help write and
 restructure firmware code and documentation. The hardware design (schematics,
