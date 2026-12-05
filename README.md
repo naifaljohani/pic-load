@@ -9,6 +9,8 @@
 > The author accepts **no liability** for any damage, injury or loss that comes from using these files or any device made from them.
 > This disclaimer is set out in section 5 of the CERN-OHL-P and in the MIT License.
 
+<img src="docs/job1.gif" alt="PIC Load PCB 3D view" width="100%">
+
 ## Firmware
 
 See [Firmware/README.md](Firmware/README.md) for the current state and the pins in use.
