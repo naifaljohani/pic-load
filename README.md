@@ -5,6 +5,11 @@
 
 <img src="docs/job1.gif" alt="PIC Load PCB 3D view" width="100%">
 
+<p align="center">
+  <img src="docs/board_angle.jpg" alt="PIC Load assembled board" width="49%">
+  <img src="docs/board_top.jpg" alt="PIC Load assembled board, top view" width="49%">
+</p>
+
 ## Firmware
 
 See [Firmware/README.md](Firmware/README.md) for the current state and the pins in use.
