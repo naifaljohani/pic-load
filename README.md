@@ -21,8 +21,8 @@ I had no voltage reference at the time, so I designed the circuit for one and
 left it unpopulated, so I could buy and solder the part later, once components
 were available again.
 
-This is the result. Next, I plan to improve its accuracy and stability by
-soldering in the voltage reference and possibly adding a 16-bit ADC.
+This is the result. Next, I am planning to improve its accuracy and stability
+by soldering in the voltage reference and possibly adding a 16-bit ADC.
 
 ## Firmware
 
