@@ -10,6 +10,19 @@
   <img src="docs/board_top.jpg" alt="PIC Load assembled board, top view" width="49%">
 </p>
 
+## The story
+
+I started this project in 2022–2023, after the pandemic, when component supply
+chains were still struggling. So I designed it around the parts I already had in
+my lab, and did as much as I could with the PIC16F1 series and its analog
+features, just to keep the project moving.
+
+I had no voltage reference at the time, so I designed the circuit for one and
+left it unpopulated, to buy and solder later once parts were available again.
+
+This is the result. Next, I plan to improve accuracy and stability by soldering
+in the voltage reference and possibly adding a 16-bit ADC.
+
 ## Firmware
 
 See [Firmware/README.md](Firmware/README.md) for the current state and the pins in use.
