@@ -3,7 +3,7 @@
 > [!WARNING]
 > **All the designs are preliminary and not compliance certified. You have been warned.**
 
-<img src="docs/job1.gif" alt="PIC Load PCB 3D view" width="100%">
+<img src="docs/job1.gif" alt="PIC Load PCB 3D view" width="400">
 
 <p align="center">
   <img src="docs/board_angle.jpg" alt="PIC Load assembled board" width="49%">
