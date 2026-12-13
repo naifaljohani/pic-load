@@ -50,7 +50,7 @@ PrefsVaultGUID=
 PrefsRevisionGUID=
 
 [Document1]
-DocumentPath=..\..\electronic_dc_load_v1\electronic_dc_load_v1.PvLib
+DocumentPath=electronic_dc_load_v1.PvLib
 AnnotationEnabled=1
 AnnotateStartValue=1
 AnnotationIndexControlEnabled=0
@@ -67,7 +67,7 @@ GenerateClassCluster=0
 DocumentUniqueId=
 
 [Document2]
-DocumentPath=..\..\electronic_dc_load_v1\electronic_dc_load_v1.PcbLib
+DocumentPath=electronic_dc_load_v1.PcbLib
 AnnotationEnabled=1
 AnnotateStartValue=1
 AnnotationIndexControlEnabled=0
@@ -84,7 +84,7 @@ GenerateClassCluster=0
 DocumentUniqueId=TCPHJJNN
 
 [Document3]
-DocumentPath=..\..\electronic_dc_load_v1\electronic_dc_load_v1.SchLib
+DocumentPath=electronic_dc_load_v1.SchLib
 AnnotationEnabled=1
 AnnotateStartValue=1
 AnnotationIndexControlEnabled=0
@@ -101,7 +101,7 @@ GenerateClassCluster=0
 DocumentUniqueId=WBAWVJFP
 
 [Document4]
-DocumentPath=..\..\electronic_dc_load_v1\electronic_dc_load_v1.SchDoc
+DocumentPath=electronic_dc_load_v1.SchDoc
 AnnotationEnabled=1
 AnnotateStartValue=1
 AnnotationIndexControlEnabled=0
@@ -118,7 +118,7 @@ GenerateClassCluster=0
 DocumentUniqueId=AONJRYVU
 
 [Document5]
-DocumentPath=..\..\electronic_dc_load_v1\digital_components.SchLib
+DocumentPath=digital_components.SchLib
 AnnotationEnabled=1
 AnnotateStartValue=1
 AnnotationIndexControlEnabled=0
