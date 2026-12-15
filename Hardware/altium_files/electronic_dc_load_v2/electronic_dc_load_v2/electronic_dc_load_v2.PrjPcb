@@ -185,140 +185,382 @@ DItemRevisionGUID=
 GenerateClassCluster=0
 DocumentUniqueId=
 
+[Document9]
+DocumentPath=electronic_dc_load_v2.pdnaK
+AnnotationEnabled=1
+AnnotateStartValue=1
+AnnotationIndexControlEnabled=0
+AnnotateSuffix=
+AnnotateScope=All
+AnnotateOrder=-1
+DoLibraryUpdate=1
+DoDatabaseUpdate=1
+ClassGenCCAutoEnabled=1
+ClassGenCCAutoRoomEnabled=0
+ClassGenNCAutoScope=None
+DItemRevisionGUID=
+GenerateClassCluster=0
+DocumentUniqueId=
+
+[Document10]
+DocumentPath=electronic_dc_load_v2.sik
+AnnotationEnabled=1
+AnnotateStartValue=1
+AnnotationIndexControlEnabled=0
+AnnotateSuffix=
+AnnotateScope=All
+AnnotateOrder=-1
+DoLibraryUpdate=1
+DoDatabaseUpdate=1
+ClassGenCCAutoEnabled=1
+ClassGenCCAutoRoomEnabled=0
+ClassGenNCAutoScope=None
+DItemRevisionGUID=
+GenerateClassCluster=0
+DocumentUniqueId=
+
 [GeneratedDocument1]
-DocumentPath=Project Outputs for electronic_dc_load_v2\Design Rule Check - electronic_dc_load_v2.html
+DocumentPath=C:\ProgramData\Altium\Altium Designer {B77A0B90-7187-4672-AA05-BA960D283A25}\Extensions\EMIStream\Data\odb\steps\pcb\layers\comp_+_top\components
 DItemRevisionGUID=
 
 [GeneratedDocument2]
-DocumentPath=Project Outputs for electronic_dc_load_v2\NC Drill\electronic_dc_load_v2-RoundHoles.TXT
+DocumentPath=C:\ProgramData\Altium\Altium Designer {B77A0B90-7187-4672-AA05-BA960D283A25}\Extensions\EMIStreamV2\Data\odb\steps\pcb\layers\comp_+_top\components
 DItemRevisionGUID=
 
 [GeneratedDocument3]
-DocumentPath=Project Outputs for electronic_dc_load_v2\NC Drill\electronic_dc_load_v2-SlotHoles.TXT
+DocumentPath=C:\ProgramData\Altium\Altium Designer {B77A0B90-7187-4672-AA05-BA960D283A25}\Extensions\EMIStream\Data\odb\steps\pcb\eda\data
 DItemRevisionGUID=
 
 [GeneratedDocument4]
-DocumentPath=Project Outputs for electronic_dc_load_v2\Gerber\electronic_dc_load_v2.2
+DocumentPath=C:\ProgramData\Altium\Altium Designer {B77A0B90-7187-4672-AA05-BA960D283A25}\Extensions\EMIStreamV2\Data\odb\steps\pcb\eda\data
 DItemRevisionGUID=
 
 [GeneratedDocument5]
-DocumentPath=Project Outputs for electronic_dc_load_v2\Gerber\electronic_dc_load_v2.3
+DocumentPath=Project Outputs for electronic_dc_load_v2\Design Rule Check - electronic_dc_load_v2.html
 DItemRevisionGUID=
 
 [GeneratedDocument6]
-DocumentPath=Project Outputs for electronic_dc_load_v2\Gerber\electronic_dc_load_v2.5
+DocumentPath=Project Outputs for electronic_dc_load_v2\NC Drill\electronic_dc_load_v2-RoundHoles.TXT
 DItemRevisionGUID=
 
 [GeneratedDocument7]
-DocumentPath=Project Outputs for electronic_dc_load_v2\electronic_dc_load_v2.cvg
+DocumentPath=Project Outputs for electronic_dc_load_v2\NC Drill\electronic_dc_load_v2-SlotHoles.TXT
 DItemRevisionGUID=
 
 [GeneratedDocument8]
-DocumentPath=Project Outputs for electronic_dc_load_v2\IPC2581\electronic_dc_load_v2.cvg
+DocumentPath=Project Outputs for electronic_dc_load_v2\Gerber\electronic_dc_load_v2.2
 DItemRevisionGUID=
 
 [GeneratedDocument9]
-DocumentPath=Project Outputs for electronic_dc_load_v2\NC Drill\electronic_dc_load_v2.DRR
+DocumentPath=Project Outputs for electronic_dc_load_v2\Gerber\electronic_dc_load_v2.3
 DItemRevisionGUID=
 
 [GeneratedDocument10]
-DocumentPath=Project Outputs for electronic_dc_load_v2\electronic_dc_load_v2.EXTREP
+DocumentPath=Project Outputs for electronic_dc_load_v2\Gerber\electronic_dc_load_v2.5
 DItemRevisionGUID=
 
 [GeneratedDocument11]
-DocumentPath=Project Outputs for electronic_dc_load_v2\Gerber\electronic_dc_load_v2.EXTREP
+DocumentPath=Project Outputs for electronic_dc_load_v2\electronic_dc_load_v2.cvg
 DItemRevisionGUID=
 
 [GeneratedDocument12]
-DocumentPath=Project Outputs for electronic_dc_load_v2\Gerber\electronic_dc_load_v2.G1
+DocumentPath=Project Outputs for electronic_dc_load_v2\IPC2581\electronic_dc_load_v2.cvg
 DItemRevisionGUID=
 
 [GeneratedDocument13]
-DocumentPath=Project Outputs for electronic_dc_load_v2\Gerber\electronic_dc_load_v2.G2
+DocumentPath=Project Outputs for electronic_dc_load_v2\NC Drill\electronic_dc_load_v2.DRR
 DItemRevisionGUID=
 
 [GeneratedDocument14]
-DocumentPath=Project Outputs for electronic_dc_load_v2\Gerber\electronic_dc_load_v2.GBL
+DocumentPath=Project Outputs for electronic_dc_load_v2\electronic_dc_load_v2.EXTREP
 DItemRevisionGUID=
 
 [GeneratedDocument15]
-DocumentPath=Project Outputs for electronic_dc_load_v2\Gerber\electronic_dc_load_v2.GBO
+DocumentPath=Project Outputs for electronic_dc_load_v2\Gerber\electronic_dc_load_v2.EXTREP
 DItemRevisionGUID=
 
 [GeneratedDocument16]
-DocumentPath=Project Outputs for electronic_dc_load_v2\Gerber\electronic_dc_load_v2.GBP
+DocumentPath=Project Outputs for electronic_dc_load_v2\Gerber\electronic_dc_load_v2.G1
 DItemRevisionGUID=
 
 [GeneratedDocument17]
-DocumentPath=Project Outputs for electronic_dc_load_v2\Gerber\electronic_dc_load_v2.GBS
+DocumentPath=Project Outputs for electronic_dc_load_v2\Gerber\electronic_dc_load_v2.G2
 DItemRevisionGUID=
 
 [GeneratedDocument18]
-DocumentPath=Project Outputs for electronic_dc_load_v2\Gerber\electronic_dc_load_v2.GKO
+DocumentPath=Project Outputs for electronic_dc_load_v2\Gerber\electronic_dc_load_v2.GBL
 DItemRevisionGUID=
 
 [GeneratedDocument19]
-DocumentPath=Project Outputs for electronic_dc_load_v2\Gerber\electronic_dc_load_v2.GM1
+DocumentPath=Project Outputs for electronic_dc_load_v2\Gerber\electronic_dc_load_v2.GBO
 DItemRevisionGUID=
 
 [GeneratedDocument20]
-DocumentPath=Project Outputs for electronic_dc_load_v2\Gerber\electronic_dc_load_v2.GM13
+DocumentPath=Project Outputs for electronic_dc_load_v2\Gerber\electronic_dc_load_v2.GBP
 DItemRevisionGUID=
 
 [GeneratedDocument21]
-DocumentPath=Project Outputs for electronic_dc_load_v2\Gerber\electronic_dc_load_v2.GM15
+DocumentPath=Project Outputs for electronic_dc_load_v2\Gerber\electronic_dc_load_v2.GBS
 DItemRevisionGUID=
 
 [GeneratedDocument22]
-DocumentPath=Project Outputs for electronic_dc_load_v2\Gerber\electronic_dc_load_v2.GML
+DocumentPath=Project Outputs for electronic_dc_load_v2\Gerber\electronic_dc_load_v2.GKO
 DItemRevisionGUID=
 
 [GeneratedDocument23]
-DocumentPath=Project Outputs for electronic_dc_load_v2\Gerber\electronic_dc_load_v2.GPB
+DocumentPath=Project Outputs for electronic_dc_load_v2\Gerber\electronic_dc_load_v2.GM1
 DItemRevisionGUID=
 
 [GeneratedDocument24]
-DocumentPath=Project Outputs for electronic_dc_load_v2\Gerber\electronic_dc_load_v2.GPT
+DocumentPath=Project Outputs for electronic_dc_load_v2\Gerber\electronic_dc_load_v2.GM13
 DItemRevisionGUID=
 
 [GeneratedDocument25]
-DocumentPath=Project Outputs for electronic_dc_load_v2\Gerber\electronic_dc_load_v2.GTL
+DocumentPath=Project Outputs for electronic_dc_load_v2\Gerber\electronic_dc_load_v2.GM15
 DItemRevisionGUID=
 
 [GeneratedDocument26]
-DocumentPath=Project Outputs for electronic_dc_load_v2\Gerber\electronic_dc_load_v2.GTO
+DocumentPath=Project Outputs for electronic_dc_load_v2\Gerber\electronic_dc_load_v2.GML
 DItemRevisionGUID=
 
 [GeneratedDocument27]
-DocumentPath=Project Outputs for electronic_dc_load_v2\Gerber\electronic_dc_load_v2.GTP
+DocumentPath=Project Outputs for electronic_dc_load_v2\Gerber\electronic_dc_load_v2.GPB
 DItemRevisionGUID=
 
 [GeneratedDocument28]
-DocumentPath=Project Outputs for electronic_dc_load_v2\Gerber\electronic_dc_load_v2.GTS
+DocumentPath=Project Outputs for electronic_dc_load_v2\Gerber\electronic_dc_load_v2.GPT
 DItemRevisionGUID=
 
 [GeneratedDocument29]
-DocumentPath=Project Outputs for electronic_dc_load_v2\NC Drill\electronic_dc_load_v2.LDP
+DocumentPath=Project Outputs for electronic_dc_load_v2\Gerber\electronic_dc_load_v2.GTL
 DItemRevisionGUID=
 
 [GeneratedDocument30]
-DocumentPath=Project Outputs for electronic_dc_load_v2\electronic_dc_load_v2.REP
+DocumentPath=Project Outputs for electronic_dc_load_v2\Gerber\electronic_dc_load_v2.GTO
 DItemRevisionGUID=
 
 [GeneratedDocument31]
-DocumentPath=Project Outputs for electronic_dc_load_v2\Gerber\electronic_dc_load_v2.REP
+DocumentPath=Project Outputs for electronic_dc_load_v2\Gerber\electronic_dc_load_v2.GTP
 DItemRevisionGUID=
 
 [GeneratedDocument32]
-DocumentPath=Project Outputs for electronic_dc_load_v2\electronic_dc_load_v2.RUL
+DocumentPath=Project Outputs for electronic_dc_load_v2\Gerber\electronic_dc_load_v2.GTS
 DItemRevisionGUID=
 
 [GeneratedDocument33]
-DocumentPath=Project Outputs for electronic_dc_load_v2\Gerber\electronic_dc_load_v2.RUL
+DocumentPath=Project Outputs for electronic_dc_load_v2\NC Drill\electronic_dc_load_v2.LDP
 DItemRevisionGUID=
 
 [GeneratedDocument34]
+DocumentPath=C:\ProgramData\Altium\Altium Designer {B77A0B90-7187-4672-AA05-BA960D283A25}\Extensions\EMIStream\Data\electronic_dc_load_v2.REP
+DItemRevisionGUID=
+
+[GeneratedDocument35]
+DocumentPath=C:\ProgramData\Altium\Altium Designer {B77A0B90-7187-4672-AA05-BA960D283A25}\Extensions\EMIStreamV2\Data\electronic_dc_load_v2.REP
+DItemRevisionGUID=
+
+[GeneratedDocument36]
+DocumentPath=Project Outputs for electronic_dc_load_v2\electronic_dc_load_v2.REP
+DItemRevisionGUID=
+
+[GeneratedDocument37]
+DocumentPath=Project Outputs for electronic_dc_load_v2\Gerber\electronic_dc_load_v2.REP
+DItemRevisionGUID=
+
+[GeneratedDocument38]
+DocumentPath=Project Outputs for electronic_dc_load_v2\electronic_dc_load_v2.RUL
+DItemRevisionGUID=
+
+[GeneratedDocument39]
+DocumentPath=Project Outputs for electronic_dc_load_v2\Gerber\electronic_dc_load_v2.RUL
+DItemRevisionGUID=
+
+[GeneratedDocument40]
 DocumentPath=Project Outputs for electronic_dc_load_v2\electronic_dc_load_v2.xlsx
+DItemRevisionGUID=
+
+[GeneratedDocument41]
+DocumentPath=C:\ProgramData\Altium\Altium Designer {B77A0B90-7187-4672-AA05-BA960D283A25}\Extensions\EMIStream\Data\odb\steps\pcb\layers\bottom_layer_pwr_\features
+DItemRevisionGUID=
+
+[GeneratedDocument42]
+DocumentPath=C:\ProgramData\Altium\Altium Designer {B77A0B90-7187-4672-AA05-BA960D283A25}\Extensions\EMIStream\Data\odb\steps\pcb\layers\bottom_overlay\features
+DItemRevisionGUID=
+
+[GeneratedDocument43]
+DocumentPath=C:\ProgramData\Altium\Altium Designer {B77A0B90-7187-4672-AA05-BA960D283A25}\Extensions\EMIStream\Data\odb\steps\pcb\layers\bottom_paste\features
+DItemRevisionGUID=
+
+[GeneratedDocument44]
+DocumentPath=C:\ProgramData\Altium\Altium Designer {B77A0B90-7187-4672-AA05-BA960D283A25}\Extensions\EMIStream\Data\odb\steps\pcb\layers\bottom_solder\features
+DItemRevisionGUID=
+
+[GeneratedDocument45]
+DocumentPath=C:\ProgramData\Altium\Altium Designer {B77A0B90-7187-4672-AA05-BA960D283A25}\Extensions\EMIStream\Data\odb\steps\pcb\layers\bottom_surface_finish\features
+DItemRevisionGUID=
+
+[GeneratedDocument46]
+DocumentPath=C:\ProgramData\Altium\Altium Designer {B77A0B90-7187-4672-AA05-BA960D283A25}\Extensions\EMIStream\Data\odb\steps\pcb\layers\comp_+_top\features
+DItemRevisionGUID=
+
+[GeneratedDocument47]
+DocumentPath=C:\ProgramData\Altium\Altium Designer {B77A0B90-7187-4672-AA05-BA960D283A25}\Extensions\EMIStream\Data\odb\steps\pcb\layers\dielectric_1\features
+DItemRevisionGUID=
+
+[GeneratedDocument48]
+DocumentPath=C:\ProgramData\Altium\Altium Designer {B77A0B90-7187-4672-AA05-BA960D283A25}\Extensions\EMIStream\Data\odb\steps\pcb\layers\dielectric_2\features
+DItemRevisionGUID=
+
+[GeneratedDocument49]
+DocumentPath=C:\ProgramData\Altium\Altium Designer {B77A0B90-7187-4672-AA05-BA960D283A25}\Extensions\EMIStream\Data\odb\steps\pcb\layers\dielectric_3\features
+DItemRevisionGUID=
+
+[GeneratedDocument50]
+DocumentPath=C:\ProgramData\Altium\Altium Designer {B77A0B90-7187-4672-AA05-BA960D283A25}\Extensions\EMIStream\Data\odb\steps\pcb\layers\drill_plated_bottom_layer_pwr_-top_layer\features
+DItemRevisionGUID=
+
+[GeneratedDocument51]
+DocumentPath=C:\ProgramData\Altium\Altium Designer {B77A0B90-7187-4672-AA05-BA960D283A25}\Extensions\EMIStream\Data\odb\steps\pcb\layers\int1_gnd_\features
+DItemRevisionGUID=
+
+[GeneratedDocument52]
+DocumentPath=C:\ProgramData\Altium\Altium Designer {B77A0B90-7187-4672-AA05-BA960D283A25}\Extensions\EMIStream\Data\odb\steps\pcb\layers\int2\features
+DItemRevisionGUID=
+
+[GeneratedDocument53]
+DocumentPath=C:\ProgramData\Altium\Altium Designer {B77A0B90-7187-4672-AA05-BA960D283A25}\Extensions\EMIStream\Data\odb\steps\pcb\layers\top_layer\features
+DItemRevisionGUID=
+
+[GeneratedDocument54]
+DocumentPath=C:\ProgramData\Altium\Altium Designer {B77A0B90-7187-4672-AA05-BA960D283A25}\Extensions\EMIStream\Data\odb\steps\pcb\layers\top_overlay\features
+DItemRevisionGUID=
+
+[GeneratedDocument55]
+DocumentPath=C:\ProgramData\Altium\Altium Designer {B77A0B90-7187-4672-AA05-BA960D283A25}\Extensions\EMIStream\Data\odb\steps\pcb\layers\top_paste\features
+DItemRevisionGUID=
+
+[GeneratedDocument56]
+DocumentPath=C:\ProgramData\Altium\Altium Designer {B77A0B90-7187-4672-AA05-BA960D283A25}\Extensions\EMIStream\Data\odb\steps\pcb\layers\top_solder\features
+DItemRevisionGUID=
+
+[GeneratedDocument57]
+DocumentPath=C:\ProgramData\Altium\Altium Designer {B77A0B90-7187-4672-AA05-BA960D283A25}\Extensions\EMIStream\Data\odb\steps\pcb\layers\top_surface_finish\features
+DItemRevisionGUID=
+
+[GeneratedDocument58]
+DocumentPath=C:\ProgramData\Altium\Altium Designer {B77A0B90-7187-4672-AA05-BA960D283A25}\Extensions\EMIStreamV2\Data\odb\steps\pcb\layers\bottom_layer_pwr_\features
+DItemRevisionGUID=
+
+[GeneratedDocument59]
+DocumentPath=C:\ProgramData\Altium\Altium Designer {B77A0B90-7187-4672-AA05-BA960D283A25}\Extensions\EMIStreamV2\Data\odb\steps\pcb\layers\bottom_overlay\features
+DItemRevisionGUID=
+
+[GeneratedDocument60]
+DocumentPath=C:\ProgramData\Altium\Altium Designer {B77A0B90-7187-4672-AA05-BA960D283A25}\Extensions\EMIStreamV2\Data\odb\steps\pcb\layers\bottom_paste\features
+DItemRevisionGUID=
+
+[GeneratedDocument61]
+DocumentPath=C:\ProgramData\Altium\Altium Designer {B77A0B90-7187-4672-AA05-BA960D283A25}\Extensions\EMIStreamV2\Data\odb\steps\pcb\layers\bottom_solder\features
+DItemRevisionGUID=
+
+[GeneratedDocument62]
+DocumentPath=C:\ProgramData\Altium\Altium Designer {B77A0B90-7187-4672-AA05-BA960D283A25}\Extensions\EMIStreamV2\Data\odb\steps\pcb\layers\bottom_surface_finish\features
+DItemRevisionGUID=
+
+[GeneratedDocument63]
+DocumentPath=C:\ProgramData\Altium\Altium Designer {B77A0B90-7187-4672-AA05-BA960D283A25}\Extensions\EMIStreamV2\Data\odb\steps\pcb\layers\comp_+_top\features
+DItemRevisionGUID=
+
+[GeneratedDocument64]
+DocumentPath=C:\ProgramData\Altium\Altium Designer {B77A0B90-7187-4672-AA05-BA960D283A25}\Extensions\EMIStreamV2\Data\odb\steps\pcb\layers\dielectric_1\features
+DItemRevisionGUID=
+
+[GeneratedDocument65]
+DocumentPath=C:\ProgramData\Altium\Altium Designer {B77A0B90-7187-4672-AA05-BA960D283A25}\Extensions\EMIStreamV2\Data\odb\steps\pcb\layers\dielectric_2\features
+DItemRevisionGUID=
+
+[GeneratedDocument66]
+DocumentPath=C:\ProgramData\Altium\Altium Designer {B77A0B90-7187-4672-AA05-BA960D283A25}\Extensions\EMIStreamV2\Data\odb\steps\pcb\layers\dielectric_3\features
+DItemRevisionGUID=
+
+[GeneratedDocument67]
+DocumentPath=C:\ProgramData\Altium\Altium Designer {B77A0B90-7187-4672-AA05-BA960D283A25}\Extensions\EMIStreamV2\Data\odb\steps\pcb\layers\drill_plated_bottom_layer_pwr_-top_layer\features
+DItemRevisionGUID=
+
+[GeneratedDocument68]
+DocumentPath=C:\ProgramData\Altium\Altium Designer {B77A0B90-7187-4672-AA05-BA960D283A25}\Extensions\EMIStreamV2\Data\odb\steps\pcb\layers\int1_gnd_\features
+DItemRevisionGUID=
+
+[GeneratedDocument69]
+DocumentPath=C:\ProgramData\Altium\Altium Designer {B77A0B90-7187-4672-AA05-BA960D283A25}\Extensions\EMIStreamV2\Data\odb\steps\pcb\layers\int2\features
+DItemRevisionGUID=
+
+[GeneratedDocument70]
+DocumentPath=C:\ProgramData\Altium\Altium Designer {B77A0B90-7187-4672-AA05-BA960D283A25}\Extensions\EMIStreamV2\Data\odb\steps\pcb\layers\top_layer\features
+DItemRevisionGUID=
+
+[GeneratedDocument71]
+DocumentPath=C:\ProgramData\Altium\Altium Designer {B77A0B90-7187-4672-AA05-BA960D283A25}\Extensions\EMIStreamV2\Data\odb\steps\pcb\layers\top_overlay\features
+DItemRevisionGUID=
+
+[GeneratedDocument72]
+DocumentPath=C:\ProgramData\Altium\Altium Designer {B77A0B90-7187-4672-AA05-BA960D283A25}\Extensions\EMIStreamV2\Data\odb\steps\pcb\layers\top_paste\features
+DItemRevisionGUID=
+
+[GeneratedDocument73]
+DocumentPath=C:\ProgramData\Altium\Altium Designer {B77A0B90-7187-4672-AA05-BA960D283A25}\Extensions\EMIStreamV2\Data\odb\steps\pcb\layers\top_solder\features
+DItemRevisionGUID=
+
+[GeneratedDocument74]
+DocumentPath=C:\ProgramData\Altium\Altium Designer {B77A0B90-7187-4672-AA05-BA960D283A25}\Extensions\EMIStreamV2\Data\odb\steps\pcb\layers\top_surface_finish\features
+DItemRevisionGUID=
+
+[GeneratedDocument75]
+DocumentPath=C:\ProgramData\Altium\Altium Designer {B77A0B90-7187-4672-AA05-BA960D283A25}\Extensions\EMIStream\Data\odb\matrix\matrix
+DItemRevisionGUID=
+
+[GeneratedDocument76]
+DocumentPath=C:\ProgramData\Altium\Altium Designer {B77A0B90-7187-4672-AA05-BA960D283A25}\Extensions\EMIStreamV2\Data\odb\matrix\matrix
+DItemRevisionGUID=
+
+[GeneratedDocument77]
+DocumentPath=C:\ProgramData\Altium\Altium Designer {B77A0B90-7187-4672-AA05-BA960D283A25}\Extensions\EMIStream\Data\odb\steps\pcb\netlists\cadnet\netlist
+DItemRevisionGUID=
+
+[GeneratedDocument78]
+DocumentPath=C:\ProgramData\Altium\Altium Designer {B77A0B90-7187-4672-AA05-BA960D283A25}\Extensions\EMIStreamV2\Data\odb\steps\pcb\netlists\cadnet\netlist
+DItemRevisionGUID=
+
+[GeneratedDocument79]
+DocumentPath=C:\ProgramData\Altium\Altium Designer {B77A0B90-7187-4672-AA05-BA960D283A25}\Extensions\EMIStream\Data\Pick Place for electronic_dc_load_v2.csv
+DItemRevisionGUID=
+
+[GeneratedDocument80]
+DocumentPath=C:\ProgramData\Altium\Altium Designer {B77A0B90-7187-4672-AA05-BA960D283A25}\Extensions\EMIStreamV2\Data\Pick Place for electronic_dc_load_v2.csv
+DItemRevisionGUID=
+
+[GeneratedDocument81]
+DocumentPath=C:\ProgramData\Altium\Altium Designer {B77A0B90-7187-4672-AA05-BA960D283A25}\Extensions\EMIStream\Data\odb\steps\pcb\profile
+DItemRevisionGUID=
+
+[GeneratedDocument82]
+DocumentPath=C:\ProgramData\Altium\Altium Designer {B77A0B90-7187-4672-AA05-BA960D283A25}\Extensions\EMIStreamV2\Data\odb\steps\pcb\profile
+DItemRevisionGUID=
+
+[GeneratedDocument83]
+DocumentPath=C:\ProgramData\Altium\Altium Designer {B77A0B90-7187-4672-AA05-BA960D283A25}\Extensions\EMIStream\Data\odb\steps\pcb\stephdr
+DItemRevisionGUID=
+
+[GeneratedDocument84]
+DocumentPath=C:\ProgramData\Altium\Altium Designer {B77A0B90-7187-4672-AA05-BA960D283A25}\Extensions\EMIStreamV2\Data\odb\steps\pcb\stephdr
+DItemRevisionGUID=
+
+[GeneratedDocument85]
+DocumentPath=C:\ProgramData\Altium\Altium Designer {B77A0B90-7187-4672-AA05-BA960D283A25}\Extensions\EMIStream\Data\odb\steps\pcb\layers\drill_plated_bottom_layer_pwr_-top_layer\tools
+DItemRevisionGUID=
+
+[GeneratedDocument86]
+DocumentPath=C:\ProgramData\Altium\Altium Designer {B77A0B90-7187-4672-AA05-BA960D283A25}\Extensions\EMIStreamV2\Data\odb\steps\pcb\layers\drill_plated_bottom_layer_pwr_-top_layer\tools
 DItemRevisionGUID=
 
 [Configuration1]
@@ -376,6 +618,126 @@ SaveSettingsToOutJob=-1
 
 [Generic_EDE]
 OutputDir=
+
+[Generic_SignalIntegritySimulation]
+SignalIntegrityInitialised=-1
+TrackImpedance=100
+TrackLength=20000000
+UseManhattan=-1
+UseSupplyNetsRules=-1
+SupplyNetsCount=0
+UseStimulusRules=-1
+StimKind=1
+StimLevel=0
+StimStartTime=1E-8
+StimStopTime=6E-8
+StimPeriodTime=1E-7
+
+[Generic_SignalIntegrityPanelSetup]
+TerminationName0=No Termination
+TerminationEnabled0=True
+TerminationSweeps0=1
+TerminationName1=Serial Res
+TerminationEnabled1=False
+TerminationSweeps1=10
+TerminationName2=Parallel Res to VCC
+TerminationEnabled2=False
+TerminationSweeps2=10
+TerminationName3=Parallel Res to GND
+TerminationEnabled3=False
+TerminationSweeps3=10
+TerminationName4=Parallel Res to VCC & GND
+TerminationEnabled4=False
+TerminationSweeps4=10
+TerminationName5=Parallel Cap to GND
+TerminationEnabled5=False
+TerminationSweeps5=10
+TerminationName6=Res and Cap to GND
+TerminationEnabled6=False
+TerminationSweeps6=10
+TerminationName7=Parallel Schottky Diodes
+TerminationEnabled7=False
+TerminationSweeps7=10
+TerminationMinR10=0
+TerminationMaxR10=0
+TerminationPrefR10=0
+TerminationMinR20=0
+TerminationMaxR20=0
+TerminationPrefR20=0
+TerminationMinC0=0
+TerminationMaxC0=0
+TerminationPrefC0=0
+TerminationVCC0=0
+TerminationMinR11=25
+TerminationMaxR11=150
+TerminationPrefR11=47
+TerminationMinR21=0
+TerminationMaxR21=0
+TerminationPrefR21=0
+TerminationMinC1=0
+TerminationMaxC1=0
+TerminationPrefC1=0
+TerminationVCC1=0
+TerminationMinR12=50
+TerminationMaxR12=200
+TerminationPrefR12=100
+TerminationMinR22=0
+TerminationMaxR22=0
+TerminationPrefR22=0
+TerminationMinC2=0
+TerminationMaxC2=0
+TerminationPrefC2=0
+TerminationVCC2=5
+TerminationMinR13=0
+TerminationMaxR13=0
+TerminationPrefR13=0
+TerminationMinR23=50
+TerminationMaxR23=200
+TerminationPrefR23=100
+TerminationMinC3=0
+TerminationMaxC3=0
+TerminationPrefC3=0
+TerminationVCC3=0
+TerminationMinR14=50
+TerminationMaxR14=200
+TerminationPrefR14=100
+TerminationMinR24=50
+TerminationMaxR24=200
+TerminationPrefR24=100
+TerminationMinC4=0
+TerminationMaxC4=0
+TerminationPrefC4=0
+TerminationVCC4=5
+TerminationMinR15=0
+TerminationMaxR15=0
+TerminationPrefR15=0
+TerminationMinR25=0
+TerminationMaxR25=0
+TerminationPrefR25=0
+TerminationMinC5=2.35E-11
+TerminationMaxC5=9.4E-11
+TerminationPrefC5=4.7E-11
+TerminationVCC5=0
+TerminationMinR16=0
+TerminationMaxR16=0
+TerminationPrefR16=0
+TerminationMinR26=34
+TerminationMaxR26=136
+TerminationPrefR26=68
+TerminationMinC6=5E-11
+TerminationMaxC6=2E-10
+TerminationPrefC6=1E-10
+TerminationVCC6=0
+TerminationMinR17=0
+TerminationMaxR17=0
+TerminationPrefR17=0
+TerminationMinR27=0
+TerminationMaxR27=0
+TerminationPrefR27=0
+TerminationMinC7=0
+TerminationMaxC7=0
+TerminationPrefC7=0
+TerminationVCC7=5
 
 [OutputGroup1]
 Name=Netlist Outputs
@@ -671,6 +1033,8 @@ OutputName6=ODB++ Files
 OutputDocumentPath6=
 OutputVariantName6=[No Variations]
 OutputDefault6=0
+Configuration6_Name1=OutputConfigurationParameter1
+Configuration6_Item1=Compression_None=True|Compression_tar_tgz=True|Compression_zip=True|DifferentFootprints=False|ExportPositivePlaneLayers=False|GenerateDRCRulesFile=False|IncludeUnconnectedMidLayerPads=False|IncludeVariantsData=False|MergeNetTieNets=False|ObjsInsideBoardOutlineOnly=False|ODBProfileLayer=-1000|ODBProfileLayerV7=-1|PlotBackDrillingPairs=False|PlotBlindViasPairs=False|PlotBottomLayerPlot=True|PlotBottomOverlayPlot=True|PlotBottomPastePlot=True|PlotBottomSolderPlot=True|PlotCounterHolesPairs=False|PlotDrillDrawingPairs=False|PlotDrillGuidePairs=False|PlotInternalPlane10Plot=False|PlotInternalPlane11Plot=False|PlotInternalPlane12Plot=False|PlotInternalPlane13Plot=False|PlotInternalPlane14Plot=False|PlotInternalPlane15Plot=False|PlotInternalPlane16Plot=False|PlotInternalPlane1Plot=False|PlotInternalPlane2Plot=False|PlotInternalPlane3Plot=False|PlotInternalPlane4Plot=False|PlotInternalPlane5Plot=False|PlotInternalPlane6Plot=False|PlotInternalPlane7Plot=False|PlotInternalPlane8Plot=False|PlotInternalPlane9Plot=False|PlotKeepOutLayerPlot=False|PlotMechanical10Plot=False|PlotMechanical11Plot=False|PlotMechanical12Plot=False|PlotMechanical13Plot=False|PlotMechanical14Plot=False|PlotMechanical15Plot=False|PlotMechanical16Plot=False|PlotMechanical1Plot=False|PlotMechanical2Plot=False|PlotMechanical3Plot=False|PlotMechanical4Plot=False|PlotMechanical5Plot=False|PlotMechanical6Plot=False|PlotMechanical7Plot=False|PlotMechanical8Plot=False|PlotMechanical9Plot=False|PlotMicroViasPairs=False|PlotMidLayer10Plot=False|PlotMidLayer11Plot=False|PlotMidLayer12Plot=False|PlotMidLayer13Plot=False|PlotMidLayer14Plot=False|PlotMidLayer15Plot=False|PlotMidLayer16Plot=False|PlotMidLayer17Plot=False|PlotMidLayer18Plot=False|PlotMidLayer19Plot=False|PlotMidLayer1Plot=True|PlotMidLayer20Plot=False|PlotMidLayer21Plot=False|PlotMidLayer22Plot=False|PlotMidLayer23Plot=False|PlotMidLayer24Plot=False|PlotMidLayer25Plot=False|PlotMidLayer26Plot=False|PlotMidLayer27Plot=False|PlotMidLayer28Plot=False|PlotMidLayer29Plot=False|PlotMidLayer2Plot=True|PlotMidLayer30Plot=False|PlotMidLayer3Plot=False|PlotMidLayer4Plot=False|PlotMidLayer5Plot=False|PlotMidLayer6Plot=False|PlotMidLayer7Plot=False|PlotMidLayer8Plot=False|PlotMidLayer9Plot=False|PlotNPTHPairs=False|PlotPTHPairs=False|PlotTopLayerPlot=True|PlotTopOverlayPlot=True|PlotTopPastePlot=True|PlotTopSolderPlot=True|PlotViaTypeDrillDrawingPairs=False|PlotViaTypeDrillGuidePairs=False|PlotViaTypeDrillPairs=False|Record=ODBView|ToolsByDrillSymbols=False|Units=Metric|DocumentPath=
 OutputType7=Mask
 OutputName7=Solder/Paste Mask Prints
 OutputDocumentPath7=
@@ -778,6 +1142,11 @@ OutputDocumentPath9=
 OutputVariantName9=[No Variations]
 OutputDefault9=0
 PageOptions9=Record=PageOptions|CenterHorizontal=True|CenterVertical=True|PrintScale=1.00|XCorrection=1.00|YCorrection=1.00|PrintKind=1|BorderSize=5000000|LeftOffset=0|BottomOffset=0|Orientation=2|PaperLength=1000|PaperWidth=1000|Scale=100|PaperSource=7|PrintQuality=-3|MediaType=1|DitherType=10|PrintScaleMode=1|PaperKind=Letter|PaperIndex=1
+OutputType10=BOM_ReportManufacturing
+OutputName10=Manufacturing Data
+OutputDocumentPath10=
+OutputVariantName10=[No Variations]
+OutputDefault10=0
 
 [OutputGroup7]
 Name=Other Outputs
@@ -900,6 +1269,11 @@ OutputName12=Web Review Data
 OutputDocumentPath12=
 OutputVariantName12=
 OutputDefault12=0
+OutputType13=AnsysEDB
+OutputName13=Ansys EDB
+OutputDocumentPath13=
+OutputVariantName13=
+OutputDefault13=0
 
 [OutputGroup10]
 Name=PostProcess Outputs
@@ -1063,6 +1437,27 @@ Type147=1
 Type148=1
 Type149=1
 Type150=1
+Type151=1
+Type152=1
+Type153=1
+Type154=1
+Type155=1
+Type156=1
+Type157=1
+Type158=1
+Type159=1
+Type160=1
+Type161=1
+Type162=1
+Type163=1
+Type164=1
+Type165=1
+Type166=1
+Type167=1
+Type168=1
+Type169=1
+Type170=1
+Type171=1
 
 [Difference Levels]
 Type1=1
@@ -1146,6 +1541,20 @@ Type78=1
 Type79=1
 Type80=1
 Type81=1
+Type82=1
+Type83=1
+Type84=1
+Type85=1
+Type86=1
+Type87=1
+Type88=1
+Type89=1
+Type90=1
+Type91=1
+Type92=1
+Type93=1
+Type94=1
+Type95=1
 
 [Electrical Rules Check]
 Type1=1
@@ -1302,6 +1711,19 @@ Type151=2
 Type152=1
 Type153=1
 Type154=0
+Type155=0
+Type156=0
+Type157=0
+Type158=0
+Type159=0
+Type160=0
+Type161=0
+Type162=1
+Type163=1
+Type164=1
+Type165=2
+Type166=2
+Type167=2
 
 [ERC Connection Matrix]
 L1=NNNNNNNNNNNWNNNWW

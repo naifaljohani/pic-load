@@ -1,0 +1,48 @@
+StiFile 1.2
+# File generated on Mon Dec 14 13:55:09 2026
+
+Electric 1:
+  name: "F1"
+  voltage: 0.00380482
+  current: 3.75004
+  pluspin: 1  voltage: 11.9719  current: 0.0794835  name: "F1-3"
+  pluspin: 2  voltage: 11.972  current: 3.67055  name: "F1-4"
+  minpin: 3  voltage: 11.9682  current: -2.00165  name: "F1-1"
+  minpin: 4  voltage: 11.9682  current: -1.74839  name: "F1-2"
+
+Electric 2:
+  name: "U10"
+  voltage: 0.00380638
+  current: 3.75004
+  pluspin: 6  voltage: 11.9591  current: 1.74322  name: "U10-1"
+  pluspin: 5  voltage: 11.9591  current: 2.00682  name: "U10-3"
+  minpin: 7  voltage: 11.9553  current: -3.75004  name: "U10-2"
+
+Electric 3:
+  name: "B1"
+  voltage: 11.9962
+  current: -3.75004
+  pluspin: 8  voltage: 11.9962  current: -3.75004  name: "B1-1"
+  minpin: 0  voltage: 0  current: 3.75004  name: "B1.min"
+
+Electric 4:
+  name: "Q3"
+  voltage: 11.9036
+  current: 1.25001
+  pluspin: 10  voltage: 11.9036  current: 1.25001  name: "Q3-2"
+  minpin: 0  voltage: 0  current: -1.25001  name: "Q3.min"
+
+Electric 5:
+  name: "Q5"
+  voltage: 11.9097
+  current: 1.25001
+  pluspin: 12  voltage: 11.9097  current: 1.25001  name: "Q5-2"
+  minpin: 0  voltage: 0  current: -1.25001  name: "Q5.min"
+
+Electric 6:
+  name: "Q2"
+  voltage: 11.9338
+  current: 1.25001
+  pluspin: 13  voltage: 11.9338  current: 1.25001  name: "Q2-2"
+  minpin: 0  voltage: 0  current: -1.25001  name: "Q2.min"
+
